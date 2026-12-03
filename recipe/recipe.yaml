@@ -46,6 +46,7 @@ about:
 
 extra:
   recipe-maintainers:
+    - conda-forge/scikit-hep
     - ikrommyd
     - MialLewis
     - SilkeSchomann
