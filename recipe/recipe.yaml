@@ -1,19 +1,18 @@
 schema_version: 1
 
 context:
-  name: jacobi
-  version: "0.10.0"
+  version: "0.10.1"
 
 package:
-  name: ${{ name|lower }}
+  name: jacobi
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/jacobi-${{ version }}.tar.gz
-  sha256: 42216798a031a7bc9a30e866ffaddc4c99e7391cbb2be9da5c7a164674ef28cd
+  url: https://files.pythonhosted.org/packages/source/j/jacobi/jacobi-${{ version }}.tar.gz
+  sha256: 3daf3e6c60855a2b76a770ca007029590872e38791c6fc836f2bbeec9b2cb098
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 

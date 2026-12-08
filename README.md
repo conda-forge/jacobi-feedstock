@@ -193,6 +193,7 @@ Feedstock Maintainers
 
 * [@MialLewis](https://github.com/MialLewis/)
 * [@SilkeSchomann](https://github.com/SilkeSchomann/)
+* [@conda-forge/scikit-hep](https://github.com/orgs/conda-forge/teams/scikit-hep/)
 * [@ikrommyd](https://github.com/ikrommyd/)
 * [@robertapplin](https://github.com/robertapplin/)
 
