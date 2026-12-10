@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.1"
+  version: "1.0.0"
 
 package:
   name: jacobi
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/j/jacobi/jacobi-${{ version }}.tar.gz
-  sha256: 3daf3e6c60855a2b76a770ca007029590872e38791c6fc836f2bbeec9b2cb098
+  sha256: cad3c977facee6aec553724fbcdef69d441ddbc90c28c58ffc852f4600737ce7
 
 build:
   number: 0
